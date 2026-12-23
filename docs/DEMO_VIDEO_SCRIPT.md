@@ -1,0 +1,13 @@
+# FlowPilot AI — 4-Minute HACKZENTRA 2026 Demo Video Script
+
+**Target Duration:** 4:00 minutes | **Format:** 1080p/4K 16:9 screen recording + clear voiceover
+
+| Time | Visual on Screen | Spoken Narration |
+|---|---|---|
+| **0:00–0:30** | Landing Page (`/`), highlight HACKZENTRA 2026 PS-04 badge & 7-agent roster | "Teams waste hours manually exporting spreadsheets, spotting revenue shifts, writing summaries, and drafting leadership emails. Standard chatbots only talk—they can't orchestrate, verify numbers, or enforce approvals. Meet **FlowPilot AI**." |
+| **0:30–1:00** | Login → Main Dashboard + toggle Dark/Light theme | "FlowPilot AI runs on React, FastAPI, PostgreSQL, LangGraph, and Gemini. Everything is secured with bcrypt, JWT, RBAC, and immutable audit logs." |
+| **1:00–1:40** | Document Analysis page → upload `q4_2026_sales_report.csv` → click **Run Pandas Analysis** | "First, I upload our Q4 2026 sales CSV. Notice that before an LLM even sees a prompt, our deterministic Pandas tool computes exact verified metrics: ₹3.98 Crore net revenue, 75.26% profit margin, FlowPilot Enterprise License leading at 41.12% share, plus 12 outlier transactions and 2 refunds." |
+| **1:40–2:35** | AI Agent Workspace → submit flagship prompt → watch 8-step graph light up live | "Now I give one natural-language instruction: *Analyze my sales report, identify top-performing products, prepare a business summary, and draft an email for management.* Watch our LangGraph pipeline run live: Orchestrator decomposes subtasks, Research pulls document context, Data Analysis grounds insights in verified Pandas math, Planning produces prioritized actions, Communication drafts the executive report and email, and Monitoring checks completeness and handles retries." |
+| **2:35–3:10** | Step 7 amber HITL Approval Panel → tweak email subject → click **Approve & Execute Step 8** | "Here is our responsible-AI differentiator: FlowPilot AI refuses to send emails silently. It pauses persistently in PostgreSQL for Human-in-the-Loop approval. I edit the subject line, add a reviewer note, and approve. Immediately, Step 8 Execution finalizes the report and records dispatch." |
+| **3:10–3:40** | Quick tour: Drag-and-Drop Workflow Builder → Analytics & Reports → Execution History → Settings Audit Logs | "Teams can also design custom pipelines visually, track every report and email draft, inspect step-by-step logs, and audit every user action." |
+| **3:40–4:00** | Architecture slide / README summary | "FlowPilot AI turns natural language into safe, auditable, autonomous business execution—built for HACKZENTRA 2026 Problem Statement 04. Thank you!" |

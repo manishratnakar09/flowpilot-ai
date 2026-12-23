@@ -1,0 +1,121 @@
+order_id,order_date,product,category,region,segment,sales_rep,units_sold,unit_price_inr,discount_pct,revenue_inr,profit_inr,status
+ORD-2026-1065,2026-10-04,Data Connector Suite,Integration,East India,SMB,Vikram Joshi,6,35000,8.0,193200.0,137172.0,Closed Won
+ORD-2026-1010,2026-10-05,AI Compliance Add-on,Add-on,Central India,Mid-Market,Sneha Iyer,7,48000,5.0,319200.0,241634.4,Closed Won
+ORD-2026-1042,2026-10-06,AI Compliance Add-on,Add-on,West India,Mid-Market,Ananya Verma,4,48000,0,192000,158016.0,Refunded
+ORD-2026-1049,2026-10-06,Onboarding & Training Pack,Services,East India,Mid-Market,Sneha Iyer,7,28000,0,196000,120932.0,Closed Won
+ORD-2026-1069,2026-10-06,FlowPilot Enterprise License,SaaS,South India,Enterprise,Ananya Verma,5,185000,0,925000,751100.0,Closed Won
+ORD-2026-1013,2026-10-07,FlowPilot Enterprise License,SaaS,West India,Enterprise,Ananya Verma,4,185000,0,740000,597180.0,Closed Won
+ORD-2026-1084,2026-10-07,Voice Ops Module,Add-on,South India,Enterprise,Aarav Mehta,5,54000,0,270000,197100.0,Closed Won
+ORD-2026-1086,2026-10-09,Data Connector Suite,Integration,South India,Enterprise,Vikram Joshi,8,35000,0,280000,194040.0,Pending
+ORD-2026-1035,2026-10-10,FlowPilot Enterprise License,SaaS,Central India,Enterprise,Priya Nair,9,185000,12.0,1465200.0,1216116.0,Closed Won
+ORD-2026-1007,2026-10-11,FlowPilot Team Plan,SaaS,South India,Mid-Market,Rohan Kulkarni,2,62000,8.0,114080.0,81110.88,Closed Won
+ORD-2026-1068,2026-10-11,Data Connector Suite,Integration,Central India,Enterprise,Aarav Mehta,1,35000,12.0,30800.0,19588.8,Closed Won
+ORD-2026-1087,2026-10-11,FlowPilot Team Plan,SaaS,South India,SMB,Priya Nair,2,62000,12.0,109120.0,83367.68,Closed Won
+ORD-2026-1114,2026-10-11,Voice Ops Module,Add-on,West India,Mid-Market,Priya Nair,7,54000,12.0,332640.0,244490.4,Closed Won
+ORD-2026-1002,2026-10-12,Voice Ops Module,Add-on,North India,Mid-Market,Aarav Mehta,7,54000,0,378000,250614.0,Closed Won
+ORD-2026-1097,2026-10-12,Data Connector Suite,Integration,South India,SMB,Rohan Kulkarni,6,35000,8.0,193200.0,128864.4,Closed Won
+ORD-2026-1102,2026-10-12,FlowPilot Team Plan,SaaS,South India,Enterprise,Sneha Iyer,2,62000,8.0,114080.0,89438.72,Closed Won
+ORD-2026-1025,2026-10-13,Onboarding & Training Pack,Services,West India,Mid-Market,Sneha Iyer,7,28000,5.0,186200.0,113023.4,Closed Won
+ORD-2026-1083,2026-10-13,FlowPilot Team Plan,SaaS,West India,Mid-Market,Priya Nair,5,62000,0,310000,223200.0,Closed Won
+ORD-2026-1089,2026-10-13,FlowPilot Team Plan,SaaS,North India,Enterprise,Aarav Mehta,4,62000,5.0,235600.0,177406.8,Closed Won
+ORD-2026-1057,2026-10-14,Data Connector Suite,Integration,South India,Mid-Market,Vikram Joshi,4,35000,0,140000,100520.0,Closed Won
+ORD-2026-1099,2026-10-15,Data Connector Suite,Integration,South India,Mid-Market,Priya Nair,9,35000,0,315000,221130.0,Closed Won
+ORD-2026-1058,2026-10-16,Data Connector Suite,Integration,Central India,Mid-Market,Ananya Verma,3,35000,8.0,96600.0,67909.8,Closed Won
+ORD-2026-1036,2026-10-17,AI Compliance Add-on,Add-on,North India,SMB,Sneha Iyer,2,48000,0,96000,75936.0,Closed Won
+ORD-2026-1104,2026-10-18,FlowPilot Enterprise License,SaaS,East India,Enterprise,Aarav Mehta,6,185000,8.0,1021200.0,773048.4,Closed Won
+ORD-2026-1120,2026-10-18,Onboarding & Training Pack,Services,West India,Mid-Market,Sneha Iyer,2,28000,0,56000,33264.0,Closed Won
+ORD-2026-1038,2026-10-20,AI Compliance Add-on,Add-on,West India,Mid-Market,Rohan Kulkarni,5,48000,12.0,211200.0,163257.6,Closed Won
+ORD-2026-1043,2026-10-20,FlowPilot Team Plan,SaaS,North India,Mid-Market,Rohan Kulkarni,3,62000,0,186000,144522.0,Closed Won
+ORD-2026-1108,2026-10-20,Data Connector Suite,Integration,South India,SMB,Ananya Verma,1,35000,0,35000,23975.0,Closed Won
+ORD-2026-1071,2026-10-21,AI Compliance Add-on,Add-on,West India,Mid-Market,Ananya Verma,2,48000,12.0,84480.0,63613.44,Closed Won
+ORD-2026-1054,2026-10-22,Onboarding & Training Pack,Services,South India,Enterprise,Priya Nair,2,28000,5.0,53200.0,32824.4,Closed Won
+ORD-2026-1075,2026-10-23,Onboarding & Training Pack,Services,Central India,SMB,Ananya Verma,9,28000,5.0,239400.0,150343.2,Closed Won
+ORD-2026-1096,2026-10-23,Data Connector Suite,Integration,North India,Mid-Market,Sneha Iyer,9,35000,8.0,289800.0,211843.8,Closed Won
+ORD-2026-1017,2026-10-26,FlowPilot Team Plan,SaaS,East India,Mid-Market,Aarav Mehta,6,62000,0,372000,274908.0,Closed Won
+ORD-2026-1021,2026-10-26,Onboarding & Training Pack,Services,South India,Mid-Market,Vikram Joshi,5,28000,8.0,128800.0,86167.2,Closed Won
+ORD-2026-1050,2026-10-26,AI Compliance Add-on,Add-on,Central India,Mid-Market,Sneha Iyer,7,48000,0,336000,286944.0,Closed Won
+ORD-2026-1072,2026-10-26,FlowPilot Enterprise License,SaaS,West India,Mid-Market,Aarav Mehta,5,185000,0,925000,737225.0,Closed Won
+ORD-2026-1053,2026-10-27,Data Connector Suite,Integration,West India,Mid-Market,Priya Nair,10,35000,12.0,308000.0,216216.0,Closed Won
+ORD-2026-1045,2026-10-29,FlowPilot Team Plan,SaaS,East India,Enterprise,Aarav Mehta,8,62000,5.0,471200.0,336436.8,Closed Won
+ORD-2026-1055,2026-10-29,FlowPilot Team Plan,SaaS,Central India,Mid-Market,Aarav Mehta,3,62000,0,186000,127410.0,Closed Won
+ORD-2026-1080,2026-10-29,Data Connector Suite,Integration,South India,Mid-Market,Vikram Joshi,12,35000,0,420000,278880.0,Closed Won
+ORD-2026-1095,2026-10-30,Onboarding & Training Pack,Services,Central India,Mid-Market,Rohan Kulkarni,10,28000,12.0,246400.0,163856.0,Closed Won
+ORD-2026-1022,2026-11-01,FlowPilot Team Plan,SaaS,South India,Mid-Market,Aarav Mehta,2,62000,5.0,117800.0,80339.6,Closed Won
+ORD-2026-1039,2026-11-02,FlowPilot Enterprise License,SaaS,North India,Enterprise,Priya Nair,3,185000,8.0,510600.0,414096.6,Closed Won
+ORD-2026-1115,2026-11-02,Data Connector Suite,Integration,West India,Enterprise,Vikram Joshi,5,35000,0,175000,127575.0,Closed Won
+ORD-2026-1016,2026-11-03,Voice Ops Module,Add-on,East India,Enterprise,Sneha Iyer,3,54000,12.0,142560.0,108345.6,Closed Won
+ORD-2026-1040,2026-11-03,FlowPilot Team Plan,SaaS,South India,Enterprise,Sneha Iyer,8,62000,12.0,436480.0,330851.84,Pending
+ORD-2026-1078,2026-11-03,AI Compliance Add-on,Add-on,West India,Enterprise,Priya Nair,5,48000,12.0,211200.0,174662.4,Closed Won
+ORD-2026-1008,2026-11-04,Onboarding & Training Pack,Services,North India,Mid-Market,Priya Nair,11,28000,0,308000,193116.0,Closed Won
+ORD-2026-1009,2026-11-04,Onboarding & Training Pack,Services,West India,SMB,Aarav Mehta,12,28000,12.0,295680.0,172677.12,Closed Won
+ORD-2026-1015,2026-11-04,Onboarding & Training Pack,Services,North India,Enterprise,Sneha Iyer,6,28000,0,168000,99456.0,Closed Won
+ORD-2026-1103,2026-11-04,Data Connector Suite,Integration,South India,Mid-Market,Vikram Joshi,8,35000,8.0,257600.0,169243.2,Closed Won
+ORD-2026-1119,2026-11-06,FlowPilot Team Plan,SaaS,South India,Mid-Market,Sneha Iyer,6,62000,0,372000,279000.0,Closed Won
+ORD-2026-1006,2026-11-07,Onboarding & Training Pack,Services,South India,Enterprise,Priya Nair,10,28000,5.0,266000.0,165984.0,Closed Won
+ORD-2026-1113,2026-11-07,AI Compliance Add-on,Add-on,South India,Mid-Market,Priya Nair,6,48000,8.0,264960.0,202959.36,Closed Won
+ORD-2026-1051,2026-11-08,Voice Ops Module,Add-on,South India,Mid-Market,Priya Nair,5,54000,8.0,248400.0,172886.4,Closed Won
+ORD-2026-1105,2026-11-08,Voice Ops Module,Add-on,West India,Mid-Market,Rohan Kulkarni,10,54000,8.0,496800.0,375084.0,Closed Won
+ORD-2026-1034,2026-11-10,AI Compliance Add-on,Add-on,West India,Mid-Market,Rohan Kulkarni,4,48000,5.0,182400.0,141542.4,Closed Won
+ORD-2026-1061,2026-11-12,AI Compliance Add-on,Add-on,West India,Mid-Market,Sneha Iyer,9,48000,0,432000,330480.0,Closed Won
+ORD-2026-1004,2026-11-13,AI Compliance Add-on,Add-on,West India,Enterprise,Aarav Mehta,3,48000,0,144000,123120.0,Closed Won
+ORD-2026-1005,2026-11-14,Voice Ops Module,Add-on,South India,SMB,Ananya Verma,5,54000,0,270000,199800.0,Closed Won
+ORD-2026-1052,2026-11-18,Onboarding & Training Pack,Services,West India,Mid-Market,Aarav Mehta,12,28000,0,336000,211008.0,Closed Won
+ORD-2026-1067,2026-11-18,AI Compliance Add-on,Add-on,East India,Mid-Market,Ananya Verma,4,48000,8.0,176640.0,138839.04,Closed Won
+ORD-2026-1088,2026-11-18,Data Connector Suite,Integration,Central India,Enterprise,Vikram Joshi,8,35000,5.0,266000.0,192850.0,Closed Won
+ORD-2026-1117,2026-11-19,Data Connector Suite,Integration,West India,Enterprise,Sneha Iyer,2,35000,0,70000,47040.0,Closed Won
+ORD-2026-1066,2026-11-20,Voice Ops Module,Add-on,West India,SMB,Priya Nair,10,54000,0,540000,361260.0,Closed Won
+ORD-2026-1110,2026-11-20,Onboarding & Training Pack,Services,East India,Mid-Market,Rohan Kulkarni,2,28000,5.0,53200.0,34792.8,Closed Won
+ORD-2026-1118,2026-11-20,AI Compliance Add-on,Add-on,East India,SMB,Vikram Joshi,1,48000,12.0,42240.0,35692.8,Closed Won
+ORD-2026-1033,2026-11-21,FlowPilot Enterprise License,SaaS,South India,Mid-Market,Vikram Joshi,5,185000,12.0,814000.0,638990.0,Closed Won
+ORD-2026-1046,2026-11-21,AI Compliance Add-on,Add-on,West India,Mid-Market,Ananya Verma,5,48000,0,240000,205440.0,Closed Won
+ORD-2026-1044,2026-11-22,Onboarding & Training Pack,Services,East India,Enterprise,Aarav Mehta,12,28000,0,336000,197904.0,Closed Won
+ORD-2026-1079,2026-11-22,Data Connector Suite,Integration,South India,Mid-Market,Aarav Mehta,9,35000,0,315000,222390.0,Closed Won
+ORD-2026-1090,2026-11-22,Data Connector Suite,Integration,North India,Enterprise,Rohan Kulkarni,12,35000,12.0,369600.0,252067.2,Closed Won
+ORD-2026-1107,2026-11-22,FlowPilot Enterprise License,SaaS,East India,Mid-Market,Sneha Iyer,7,185000,8.0,1191400.0,950737.2,Closed Won
+ORD-2026-1062,2026-11-23,Data Connector Suite,Integration,North India,SMB,Ananya Verma,6,35000,12.0,184800.0,125848.8,Pending
+ORD-2026-1064,2026-11-23,Voice Ops Module,Add-on,Central India,Mid-Market,Rohan Kulkarni,12,54000,12.0,570240.0,426539.52,Closed Won
+ORD-2026-1074,2026-11-23,Data Connector Suite,Integration,South India,SMB,Sneha Iyer,2,35000,8.0,64400.0,47398.4,Closed Won
+ORD-2026-1112,2026-11-25,FlowPilot Enterprise License,SaaS,West India,Enterprise,Rohan Kulkarni,3,185000,8.0,510600.0,376822.8,Closed Won
+ORD-2026-1116,2026-11-26,AI Compliance Add-on,Add-on,West India,Enterprise,Rohan Kulkarni,10,48000,5.0,456000.0,373920.0,Closed Won
+ORD-2026-1027,2026-11-27,FlowPilot Team Plan,SaaS,West India,SMB,Ananya Verma,7,62000,0,434000,308574.0,Closed Won
+ORD-2026-1030,2026-11-28,AI Compliance Add-on,Add-on,West India,Enterprise,Priya Nair,7,48000,12.0,295680.0,243344.64,Refunded
+ORD-2026-1091,2026-11-28,FlowPilot Enterprise License,SaaS,South India,Mid-Market,Priya Nair,5,185000,5.0,878750.0,709151.25,Closed Won
+ORD-2026-1109,2026-11-28,FlowPilot Enterprise License,SaaS,Central India,Enterprise,Rohan Kulkarni,4,185000,8.0,680800.0,555532.8,Closed Won
+ORD-2026-1014,2026-11-29,Voice Ops Module,Add-on,North India,Mid-Market,Sneha Iyer,5,54000,12.0,237600.0,179388.0,Pending
+ORD-2026-1020,2026-11-30,Voice Ops Module,Add-on,South India,SMB,Vikram Joshi,3,54000,5.0,153900.0,110500.2,Closed Won
+ORD-2026-1085,2026-11-30,Data Connector Suite,Integration,North India,SMB,Ananya Verma,8,35000,5.0,266000.0,172900.0,Closed Won
+ORD-2026-1018,2026-12-02,FlowPilot Enterprise License,SaaS,East India,Enterprise,Aarav Mehta,3,185000,5.0,527250.0,430763.25,Closed Won
+ORD-2026-1024,2026-12-02,FlowPilot Team Plan,SaaS,West India,Mid-Market,Ananya Verma,3,62000,12.0,163680.0,121614.24,Closed Won
+ORD-2026-1029,2026-12-02,Data Connector Suite,Integration,North India,Enterprise,Ananya Verma,4,35000,8.0,128800.0,93895.2,Closed Won
+ORD-2026-1101,2026-12-02,FlowPilot Enterprise License,SaaS,South India,Enterprise,Aarav Mehta,2,185000,12.0,325600.0,263084.8,Closed Won
+ORD-2026-1111,2026-12-02,Voice Ops Module,Add-on,South India,SMB,Priya Nair,1,54000,12.0,47520.0,31743.36,Closed Won
+ORD-2026-1011,2026-12-03,Data Connector Suite,Integration,North India,Mid-Market,Vikram Joshi,11,35000,8.0,354200.0,228813.2,Closed Won
+ORD-2026-1094,2026-12-03,Data Connector Suite,Integration,West India,Enterprise,Rohan Kulkarni,2,35000,12.0,61600.0,39054.4,Closed Won
+ORD-2026-1098,2026-12-03,AI Compliance Add-on,Add-on,South India,Mid-Market,Rohan Kulkarni,11,48000,8.0,485760.0,407552.64,Closed Won
+ORD-2026-1059,2026-12-04,Data Connector Suite,Integration,South India,Mid-Market,Rohan Kulkarni,9,35000,8.0,289800.0,211264.2,Closed Won
+ORD-2026-1032,2026-12-07,FlowPilot Team Plan,SaaS,North India,Mid-Market,Sneha Iyer,1,62000,12.0,54560.0,37591.84,Closed Won
+ORD-2026-1037,2026-12-07,FlowPilot Enterprise License,SaaS,North India,Enterprise,Aarav Mehta,6,185000,0,1110000,913530.0,Closed Won
+ORD-2026-1047,2026-12-08,AI Compliance Add-on,Add-on,West India,Mid-Market,Rohan Kulkarni,1,48000,0,48000,40608.0,Closed Won
+ORD-2026-1082,2026-12-08,Onboarding & Training Pack,Services,West India,Mid-Market,Vikram Joshi,3,28000,0,84000,49056.0,Closed Won
+ORD-2026-1003,2026-12-09,Data Connector Suite,Integration,East India,Enterprise,Priya Nair,4,35000,8.0,128800.0,89516.0,Closed Won
+ORD-2026-1041,2026-12-09,FlowPilot Enterprise License,SaaS,West India,Enterprise,Rohan Kulkarni,7,185000,12.0,1139600.0,890027.6,Pending
+ORD-2026-1092,2026-12-09,FlowPilot Team Plan,SaaS,North India,Enterprise,Rohan Kulkarni,3,62000,5.0,176700.0,136235.7,Closed Won
+ORD-2026-1106,2026-12-09,Data Connector Suite,Integration,Central India,Enterprise,Ananya Verma,8,35000,5.0,266000.0,193116.0,Closed Won
+ORD-2026-1028,2026-12-10,FlowPilot Enterprise License,SaaS,Central India,SMB,Priya Nair,2,185000,12.0,325600.0,264387.2,Closed Won
+ORD-2026-1081,2026-12-10,AI Compliance Add-on,Add-on,West India,Enterprise,Priya Nair,6,48000,8.0,264960.0,206668.8,Closed Won
+ORD-2026-1019,2026-12-12,FlowPilot Enterprise License,SaaS,Central India,Mid-Market,Priya Nair,3,185000,8.0,510600.0,413586.0,Closed Won
+ORD-2026-1070,2026-12-12,FlowPilot Team Plan,SaaS,North India,Mid-Market,Sneha Iyer,8,62000,5.0,471200.0,359996.8,Closed Won
+ORD-2026-1073,2026-12-12,FlowPilot Enterprise License,SaaS,West India,Mid-Market,Rohan Kulkarni,7,185000,12.0,1139600.0,874073.2,Closed Won
+ORD-2026-1077,2026-12-12,Voice Ops Module,Add-on,West India,Enterprise,Ananya Verma,11,54000,8.0,546480.0,380896.56,Closed Won
+ORD-2026-1093,2026-12-12,AI Compliance Add-on,Add-on,West India,Mid-Market,Rohan Kulkarni,8,48000,0,384000,307968.0,Closed Won
+ORD-2026-1012,2026-12-14,Data Connector Suite,Integration,Central India,Enterprise,Ananya Verma,10,35000,8.0,322000.0,215740.0,Closed Won
+ORD-2026-1031,2026-12-14,Onboarding & Training Pack,Services,North India,Mid-Market,Vikram Joshi,9,28000,0,252000,161784.0,Pending
+ORD-2026-1063,2026-12-14,Onboarding & Training Pack,Services,North India,Mid-Market,Ananya Verma,1,28000,12.0,24640.0,14833.28,Closed Won
+ORD-2026-1076,2026-12-15,AI Compliance Add-on,Add-on,North India,SMB,Priya Nair,6,48000,0,288000,242208.0,Closed Won
+ORD-2026-1048,2026-12-16,Data Connector Suite,Integration,Central India,Enterprise,Vikram Joshi,6,35000,5.0,199500.0,135261.0,Closed Won
+ORD-2026-1100,2026-12-19,Data Connector Suite,Integration,North India,Mid-Market,Rohan Kulkarni,11,35000,8.0,354200.0,252898.8,Closed Won
+ORD-2026-1023,2026-12-20,FlowPilot Enterprise License,SaaS,East India,Enterprise,Priya Nair,5,185000,0,925000,758500.0,Closed Won
+ORD-2026-1056,2026-12-20,Voice Ops Module,Add-on,West India,Mid-Market,Aarav Mehta,4,54000,8.0,198720.0,141886.08,Pending
+ORD-2026-1001,2026-12-21,FlowPilot Enterprise License,SaaS,North India,Enterprise,Sneha Iyer,2,185000,5.0,351500.0,262570.5,Pending
+ORD-2026-1060,2026-12-21,AI Compliance Add-on,Add-on,West India,Enterprise,Rohan Kulkarni,9,48000,8.0,397440.0,325503.36,Closed Won
+ORD-2026-1026,2026-12-22,FlowPilot Enterprise License,SaaS,East India,Enterprise,Priya Nair,2,185000,8.0,340400.0,272320.0,Closed Won
